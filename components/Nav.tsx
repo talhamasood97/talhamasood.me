@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useState, useRef } from "react";
 import { useTheme } from "./ThemeProvider";
 
 const NAV_SECTIONS = ["work", "education", "principles", "writing", "projects", "toolkit", "now", "shelf"];
@@ -9,6 +9,15 @@ export default function Nav() {
   const { theme, toggle } = useTheme();
   const [active, setActive] = useState("");
   const [scrolled, setScrolled] = useState(false);
+  const [stickerVisible, setStickerVisible] = useState(false);
+  const stickerTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+
+  const handleToggle = () => {
+    toggle();
+    setStickerVisible(true);
+    if (stickerTimer.current) clearTimeout(stickerTimer.current);
+    stickerTimer.current = setTimeout(() => setStickerVisible(false), 10000);
+  };
 
   useEffect(() => {
     const handleScroll = () => setScrolled(window.scrollY > 20);
@@ -138,7 +147,7 @@ export default function Nav() {
           {/* Theme toggle */}
           <div style={{ position: "relative" }}>
             <button
-              onClick={toggle}
+              onClick={handleToggle}
               style={{
                 display: "flex",
                 alignItems: "center",
@@ -165,7 +174,7 @@ export default function Nav() {
               <span>{theme === "dark" ? "☀️" : "🌙"}</span>
               <span>{theme === "dark" ? "Light" : "Dark"}</span>
             </button>
-            <div className="sticker">
+            <div className="sticker" style={{ opacity: stickerVisible ? 1 : 0, pointerEvents: stickerVisible ? "auto" : "none", transition: "opacity 0.4s" }}>
               <span style={{ fontSize: 18, display: "block", marginBottom: 5 }}>🌙</span>
               <strong>psst — dark mode was intentional.</strong>
               <br />

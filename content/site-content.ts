@@ -17,12 +17,11 @@ export const siteContent = {
   // ─── HERO ──────────────────────────────────────────────────
   hero: {
     meta: "Currently @ IIT Kanpur",
-    headlineLine1: "Operator,",
-    headlineLine2: "product thinker —",
-    headlineLine3: "turning journeys",
-    headlineLine4: "into",
-    headlineEmphasis: "shipped fixes.",
-    sub: "Ex-PhonePe. Two years finding where <strong>18+ insurance partner</strong> journeys leaked revenue — and fixing them with product & engineering. At IIT Kanpur now. Writing about it in public.",
+    headlineLine1: "Find the problem.",
+    headlineLine2: "Frame it right.",
+    headlineLine3: "Ship the",
+    headlineEmphasis: "fix.",
+    sub: "3+ years solving problems that impact millions of users.",
     stats: [
       { num: "18", suffix: "+", label: "Insurance partners managed" },
       { num: "40", suffix: "+", label: "Channel clients at ICICI Lombard" },
@@ -45,8 +44,8 @@ export const siteContent = {
       location: "Bengaluru",
       dates: "AUG '23 — JUL '25",
       bullets: [
-        "Led org-wide initiatives to identify and plug revenue leakages across 18+ insurance partners — tracing journey drop-offs end-to-end and partnering directly with Product & Engineering to fix the exact moments users (and revenue) disappeared.",
-        "Designed real-time CX visibility systems with the product team that cut drop-offs by 20% in the highest-churn journeys — by making the invisible visible: mapping the precise moment users abandoned, not just that they did.",
+        "Traced revenue leakages across 18+ insurance partners — mapped drop-offs end-to-end and fixed them with Product & Engineering. The work that lives at the seam of ops and product.",
+        "Built real-time CX visibility systems that cut drop-offs by 20% in the highest-churn journeys. Made the invisible visible: not just that users left, but exactly where.",
       ],
     },
     {
@@ -58,8 +57,8 @@ export const siteContent = {
       location: "Bengaluru",
       dates: "JUL '20 — NOV '21",
       bullets: [
-        "Managed operations and strategy for 40+ channel partners via SaaS CRM — the central link between partners, the product team, and senior leadership across every escalation and roadmap conversation.",
-        "Worked directly with the product team to beta-test new features, gather structured user feedback, and define acceptance criteria — the role where I first understood that ops instinct and product thinking are the same skill, differently named.",
+        "Primary contact for 40+ channel partners, the product team, and leadership — strategy, operations, and every escalation in between. Retention went from 8% to 35% in a year.",
+        "Beta-tested features, structured user feedback, defined acceptance criteria with the product team. Where I learned ops instinct and product thinking are the same skill, differently named.",
       ],
     },
   ],

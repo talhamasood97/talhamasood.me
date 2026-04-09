@@ -48,9 +48,7 @@ export default function Hero() {
           <br />
           {hero.headlineLine2}
           <br />
-          {hero.headlineLine3}
-          <br />
-          {hero.headlineLine4}{" "}
+          {hero.headlineLine3}{" "}
           <em style={{ fontStyle: "italic", color: "var(--accent)" }}>
             {hero.headlineEmphasis}
           </em>
