@@ -132,7 +132,7 @@ export default function Nav() {
                 display: "inline-block",
               }}
             />
-            Open to PM roles · Summer &apos;26
+            Strategy Intern @ Mastercard · Summer &apos;26
           </div>
 
           {/* Theme toggle */}

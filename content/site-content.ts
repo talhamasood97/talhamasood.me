@@ -11,7 +11,7 @@ export const siteContent = {
 
   // ─── NAV ───────────────────────────────────────────────────
   nav: {
-    status: "Open to PM roles · Summer '26",
+    status: "Strategy Intern @ Mastercard · Summer '26",
   },
 
   // ─── HERO ──────────────────────────────────────────────────
@@ -34,20 +34,8 @@ export const siteContent = {
   // ─── WORK ─────────────────────────────────────────────────
   // PhonePe + ICICI Lombard only.
   // IIT Kanpur and VIT live in the Education section below.
+  // Mastercard (upcoming) lives in the Now section.
   work: [
-    {
-      logo: "M",
-      logoSrc: "/logos/mastercard.jpg",
-      logoStyle: { background: "#252525", color: "#fff" },
-      role: "Strategy Intern",
-      company: "Mastercard",
-      location: "India",
-      dates: "SUMMER '26",
-      isUpcoming: true,
-      bullets: [
-        "Upcoming role — joining Mastercard's Strategy team as an intern this summer.",
-      ],
-    },
     {
       logo: "P",
       logoSrc: "/logos/phonepe.jpg",
@@ -57,11 +45,8 @@ export const siteContent = {
       location: "Bengaluru",
       dates: "AUG '23 — JUL '25",
       bullets: [
-        "Led org-wide initiatives to identify and plug revenue leakages across 15+ insurance partners using journey tracking and data analysis — the kind of work that lives between product and ops.",
-        "Collaborated with Product & Engineering to design real-time CX visibility systems; reduced drop-offs by 20% in high-churn journeys by surfacing the exact moment users abandoned.",
-        "Overhauled the motor insurance product catalogue — cut 2W errors from 10% to <2% and 4W errors from 7% to <2% by cleaning data taxonomy and rebuilding intake processes.",
-        "Streamlined recurring BAU processes by building AI-assisted scripts, reducing manual effort by 33% and cutting reporting turnaround time significantly.",
-        "Improved ticket resolution time by 35% by coordinating vendor SLAs, CX feedback loops, and targeted debugging with the engineering team.",
+        "Led org-wide initiatives to identify and plug revenue leakages across 18+ insurance partners — tracing journey drop-offs end-to-end and partnering directly with Product & Engineering to fix the exact moments users (and revenue) disappeared.",
+        "Designed real-time CX visibility systems with the product team that cut drop-offs by 20% in the highest-churn journeys — by making the invisible visible: mapping the precise moment users abandoned, not just that they did.",
       ],
     },
     {
@@ -73,10 +58,8 @@ export const siteContent = {
       location: "Bengaluru",
       dates: "JUL '20 — NOV '21",
       bullets: [
-        "Drove business operations and devised strategies for 40+ channel partners using a dedicated SaaS CRM — primary point of contact between partners, the product team, and senior leadership.",
-        "Built automated dashboards and tracking models that cut manual reporting hours by 30% and gave leadership real-time visibility into partner performance.",
-        "Increased YoY client retention from 8% to 35% in a single year by analysing churn drivers and implementing targeted re-engagement strategies.",
-        "Worked directly with the product team to beta-test new features, gather structured user feedback, and establish acceptance criteria — my first exposure to the product process from the inside.",
+        "Managed operations and strategy for 40+ channel partners via SaaS CRM — the central link between partners, the product team, and senior leadership across every escalation and roadmap conversation.",
+        "Worked directly with the product team to beta-test new features, gather structured user feedback, and define acceptance criteria — the role where I first understood that ops instinct and product thinking are the same skill, differently named.",
       ],
     },
   ],
@@ -90,7 +73,7 @@ export const siteContent = {
       institution: "Indian Institute of Technology, Kanpur",
       degree: "MBA",
       dates: "2025 — 2027",
-      note: "Sharpening product, strategy, and analytics instincts at one of India's top engineering institutes. Exploring product management, fintech, and consumer internet — and writing case studies in public.",
+      note: "Sharpening product, strategy, and analytics instincts at India's top institute. Exploring product management, fintech, and consumer internet — and writing case studies in public.",
       tags: ["Product Management", "Strategy", "Fintech"],
     },
     {
@@ -100,8 +83,17 @@ export const siteContent = {
       institution: "VIT Vellore",
       degree: "B.Tech, Electrical & Electronics Engineering",
       dates: "2016 — 2020",
-      note: "Where the systems thinking and problem-solving foundation was built. The engineering instinct that makes the product work more rigorous — and the habit of tracing problems to root causes, not symptoms.",
+      note: "Where the systems thinking and problem-solving foundation was built. The engineering instinct that makes product work more rigorous — and the habit of tracing problems to root causes, not symptoms.",
       tags: ["Electrical Engineering", "Systems Thinking"],
+    },
+    {
+      logo: "TM",
+      logoStyle: { background: "#772432", color: "#fff", fontFamily: "var(--font-jetbrains)" },
+      institution: "Toastmasters International",
+      degree: "Competent Communicator",
+      dates: "CC Credential",
+      note: "Completed the 10-speech Competent Communication manual. Competition-level public speaking in English, Hindi, and Urdu. Every product insight is worthless without the story around it.",
+      tags: ["Public Speaking", "Storytelling", "English · Hindi · Urdu"],
     },
   ],
 
@@ -229,10 +221,10 @@ export const siteContent = {
   now: {
     month: "April 2026",
     items: [
-      "Completing Year 1 of MBA at IIT Kanpur — product strategy, analytics, and a lot of case competitions.",
+      "Joining Mastercard this summer as a Strategy Intern — first seat at a global payments & strategy table. Grateful and prepared.",
+      "Wrapping up Year 1 of MBA at IIT Kanpur — product strategy, analytics, and more case competitions than I expected to enjoy.",
       "Writing the PhonePe Insurance funnel teardown — the piece closest to my actual edge.",
       "Shipping StockHealth v2 with expanded technical analysis and sector rotation signals.",
-      "Actively exploring PM internship opportunities for Summer '26. Open to fintech, consumer internet, and B2B SaaS.",
     ],
   },
 
@@ -281,7 +273,7 @@ export const siteContent = {
     headline: "Let's",
     headlineEmphasis: "build",
     headlineSuffix: "something.",
-    sub: "Open to PM internships for Summer '26 and conversations about products, strategy, fintech, or anything worth talking about.",
+    sub: "Heading to Mastercard this summer as a Strategy Intern. Always open to conversations about product, fintech, and anything worth building.",
     links: [
       { label: "mtmasood25@iitk.ac.in", href: "mailto:mtmasood25@iitk.ac.in" },
       { label: "LinkedIn", href: "https://linkedin.com/in/mohd-talha-masood-84b488138" },

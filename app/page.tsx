@@ -5,7 +5,6 @@ import Education from "@/components/Education";
 import Principles from "@/components/Principles";
 import CaseStudies from "@/components/CaseStudies";
 import Projects from "@/components/Projects";
-import Toolkit from "@/components/Toolkit";
 import Now from "@/components/Now";
 import Shelf from "@/components/Shelf";
 import Footer from "@/components/Footer";
@@ -32,9 +31,6 @@ export default function Home() {
         </div>
         <div className="page-wrap">
           <Projects />
-        </div>
-        <div className="page-wrap">
-          <Toolkit />
         </div>
         <div className="page-wrap">
           <Now />
