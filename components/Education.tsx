@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { siteContent } from "@/content/site-content";
 import FadeIn from "./FadeIn";
 
@@ -70,24 +71,40 @@ export default function Education() {
                 className="work-item"
               >
                 {/* Logo */}
-                <div
-                  style={{
-                    width: 50,
-                    height: 50,
-                    borderRadius: 12,
-                    display: "flex",
-                    alignItems: "center",
-                    justifyContent: "center",
-                    fontSize: 13,
-                    fontWeight: 600,
-                    flexShrink: 0,
-                    border: "1px solid var(--line-2)",
-                    letterSpacing: "-0.02em",
-                    ...item.logoStyle,
-                  }}
-                >
-                  {item.logo}
-                </div>
+                {(() => {
+                  const logoSrc = (item as Record<string, unknown>).logoSrc as string | undefined;
+                  return (
+                    <div
+                      style={{
+                        width: 50,
+                        height: 50,
+                        borderRadius: 12,
+                        display: "flex",
+                        alignItems: "center",
+                        justifyContent: "center",
+                        fontSize: 13,
+                        fontWeight: 600,
+                        flexShrink: 0,
+                        border: "1px solid var(--line-2)",
+                        letterSpacing: "-0.02em",
+                        overflow: "hidden",
+                        ...(logoSrc ? {} : item.logoStyle),
+                      }}
+                    >
+                      {logoSrc ? (
+                        <Image
+                          src={logoSrc}
+                          alt={item.institution}
+                          width={50}
+                          height={50}
+                          style={{ objectFit: "cover", width: "100%", height: "100%" }}
+                        />
+                      ) : (
+                        item.logo
+                      )}
+                    </div>
+                  );
+                })()}
 
                 {/* Content */}
                 <div>

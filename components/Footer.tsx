@@ -92,7 +92,7 @@ export default function Footer() {
           color: "var(--muted)",
         }}
       >
-        <span>© 2026 Talha Masood</span>
+        <span>© 2026 Mohd Talha Masood</span>
         <span>Built in public · Next.js on Vercel</span>
       </div>
 

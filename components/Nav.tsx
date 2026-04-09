@@ -81,7 +81,7 @@ export default function Nav() {
             padding: 0,
           }}
         >
-          Talha <em style={{ fontStyle: "italic", color: "var(--accent)" }}>Masood</em>
+          Mohd Talha <em style={{ fontStyle: "italic", color: "var(--accent)" }}>Masood</em>
         </button>
 
         {/* Nav links — hidden on mobile */}

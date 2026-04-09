@@ -16,18 +16,18 @@ export const siteContent = {
 
   // ─── HERO ──────────────────────────────────────────────────
   hero: {
-    meta: "Currently · MBA at IIT Kanpur",
+    meta: "Currently @ IIT Kanpur",
     headlineLine1: "Product-minded",
     headlineLine2: "operator, turning",
     headlineLine3: "messy journeys",
     headlineLine4: "into",
     headlineEmphasis: "shipped fixes.",
-    sub: "Ex-PhonePe. Two years tracing user journeys across <strong>15+ insurance partners</strong>, finding where revenue quietly leaked, and partnering with product & engineering to plug the holes. Now at IIT Kanpur — and writing about it in public.",
+    sub: "Ex-PhonePe. Two years tracing user journeys across <strong>18+ insurance partners</strong>, finding where revenue quietly leaked, and partnering with product & engineering to plug the holes. Now at IIT Kanpur — and writing about it in public.",
     stats: [
-      { num: "15", suffix: "+", label: "Insurance partners at PhonePe" },
-      { num: "20", suffix: "%", label: "Drop-off reduced in high-churn journeys" },
-      { num: "33", suffix: "%", label: "Manual effort cut via automation" },
-      { num: "35", suffix: "%", label: "Faster ticket resolution" },
+      { num: "18", suffix: "+", label: "Insurance partners at PhonePe" },
+      { num: "40", suffix: "+", label: "Channel clients at ICICI Lombard" },
+      { num: "5", suffix: "+", label: "Cross-functional teams coordinated" },
+      { num: "4", suffix: "+", label: "Scalable processes built & shipped" },
     ],
   },
 
@@ -36,7 +36,21 @@ export const siteContent = {
   // IIT Kanpur and VIT live in the Education section below.
   work: [
     {
+      logo: "M",
+      logoSrc: "/logos/mastercard.jpg",
+      logoStyle: { background: "#252525", color: "#fff" },
+      role: "Strategy Intern",
+      company: "Mastercard",
+      location: "India",
+      dates: "SUMMER '26",
+      isUpcoming: true,
+      bullets: [
+        "Upcoming role — joining Mastercard's Strategy team as an intern this summer.",
+      ],
+    },
+    {
       logo: "P",
+      logoSrc: "/logos/phonepe.jpg",
       logoStyle: { background: "#5f259f", color: "#fff", fontStyle: "italic" },
       role: "Senior Process Analyst, Insurance",
       company: "PhonePe",
@@ -52,6 +66,7 @@ export const siteContent = {
     },
     {
       logo: "i",
+      logoSrc: "/logos/icici-lombard.jpg",
       logoStyle: { background: "#ad1e23", color: "#fff" },
       role: "Operations Manager, Consulting & Analytics",
       company: "ICICI Lombard GIC",
@@ -70,6 +85,7 @@ export const siteContent = {
   education: [
     {
       logo: "IK",
+      logoSrc: "/logos/iit-kanpur.jpg",
       logoStyle: { background: "#0b3d2e", color: "#a8d5ba", fontFamily: "var(--font-fraunces)" },
       institution: "Indian Institute of Technology, Kanpur",
       degree: "MBA",
@@ -79,6 +95,7 @@ export const siteContent = {
     },
     {
       logo: "VIT",
+      logoSrc: "/logos/vit.jpg",
       logoStyle: { background: "#162040", color: "#e8c97a", fontFamily: "var(--font-jetbrains)" },
       institution: "VIT Vellore",
       degree: "B.Tech, Electrical & Electronics Engineering",

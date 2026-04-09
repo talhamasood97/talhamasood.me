@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { siteContent } from "@/content/site-content";
 import FadeIn from "./FadeIn";
 
@@ -70,36 +71,68 @@ export default function Work() {
                 className="work-item"
               >
                 {/* Logo */}
-                <div
-                  style={{
-                    width: 50,
-                    height: 50,
-                    borderRadius: 12,
-                    display: "flex",
-                    alignItems: "center",
-                    justifyContent: "center",
-                    fontSize: 20,
-                    fontFamily: "var(--font-fraunces)",
-                    fontWeight: 600,
-                    flexShrink: 0,
-                    border: "1px solid var(--line-2)",
-                    ...item.logoStyle,
-                  }}
-                >
-                  {item.logo}
-                </div>
+                {(() => {
+                  const logoSrc = (item as Record<string, unknown>).logoSrc as string | undefined;
+                  return (
+                    <div
+                      style={{
+                        width: 50,
+                        height: 50,
+                        borderRadius: 12,
+                        display: "flex",
+                        alignItems: "center",
+                        justifyContent: "center",
+                        fontSize: 20,
+                        fontFamily: "var(--font-fraunces)",
+                        fontWeight: 600,
+                        flexShrink: 0,
+                        border: "1px solid var(--line-2)",
+                        overflow: "hidden",
+                        ...(logoSrc ? {} : item.logoStyle),
+                      }}
+                    >
+                      {logoSrc ? (
+                        <Image
+                          src={logoSrc}
+                          alt={item.company}
+                          width={50}
+                          height={50}
+                          style={{ objectFit: "cover", width: "100%", height: "100%" }}
+                        />
+                      ) : (
+                        item.logo
+                      )}
+                    </div>
+                  );
+                })()}
 
                 {/* Content */}
                 <div>
-                  <div
-                    style={{
-                      fontSize: 17,
-                      fontWeight: 600,
-                      marginBottom: 3,
-                      color: "var(--text)",
-                    }}
-                  >
-                    {item.role}
+                  <div style={{ display: "flex", alignItems: "center", gap: 10, marginBottom: 3 }}>
+                    <div
+                      style={{
+                        fontSize: 17,
+                        fontWeight: 600,
+                        color: "var(--text)",
+                      }}
+                    >
+                      {item.role}
+                    </div>
+                    {Boolean((item as Record<string, unknown>).isUpcoming) && (
+                      <span style={{
+                        fontFamily: "var(--font-jetbrains)",
+                        fontSize: 9,
+                        padding: "2px 8px",
+                        borderRadius: 999,
+                        color: "var(--accent)",
+                        border: "1px solid rgba(168,213,186,0.4)",
+                        textTransform: "uppercase" as const,
+                        letterSpacing: "0.08em",
+                        whiteSpace: "nowrap" as const,
+                      }}>
+                        Upcoming
+                      </span>
+                    )}
                   </div>
                   <div
                     style={{

@@ -23,21 +23,21 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Talha Masood — Product Manager",
+  title: "Mohd Talha Masood — Product Manager",
   description:
     "Product-minded operator. Ex-PhonePe. IIT Kanpur MBA '27. Turning messy journeys into shipped fixes.",
   openGraph: {
-    title: "Talha Masood — Product Manager",
+    title: "Mohd Talha Masood — Product Manager",
     description:
       "Product-minded operator. Ex-PhonePe. IIT Kanpur MBA '27. Turning messy journeys into shipped fixes.",
     url: "https://talhamasood.me",
-    siteName: "Talha Masood",
+    siteName: "Mohd Talha Masood",
     locale: "en_IN",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Talha Masood — Product Manager",
+    title: "Mohd Talha Masood — Product Manager",
     description: "Product-minded operator. Ex-PhonePe. IIT Kanpur MBA '27.",
   },
   metadataBase: new URL("https://talhamasood.me"),
