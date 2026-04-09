@@ -62,6 +62,7 @@ export default function Hero() {
             lineHeight: 1.65,
             fontWeight: 300,
           }}
+          className="hero-sub"
           dangerouslySetInnerHTML={{ __html: hero.sub }}
         />
       </FadeIn>

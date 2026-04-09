@@ -148,6 +148,7 @@ export default function Nav() {
           <div style={{ position: "relative" }}>
             <button
               onClick={handleToggle}
+              className="theme-toggle"
               style={{
                 display: "flex",
                 alignItems: "center",

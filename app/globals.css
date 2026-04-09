@@ -189,6 +189,10 @@ a {
 
 /* ══ RESPONSIVE ══ */
 @media (max-width: 768px) {
+  body {
+    overflow-x: hidden;
+  }
+
   .page-wrap {
     padding: 0 20px;
   }
@@ -196,5 +200,53 @@ a {
   .section-grid {
     grid-template-columns: 1fr;
     gap: 20px;
+  }
+
+  /* Reduce section vertical padding across the board */
+  section {
+    padding-top: 60px !important;
+    padding-bottom: 60px !important;
+  }
+
+  /* Hero sub paragraph */
+  .hero-sub {
+    font-size: 15px !important;
+    line-height: 1.6 !important;
+  }
+
+  /* Footer bottom bar */
+  .footer-bottom {
+    flex-direction: column !important;
+    gap: 6px !important;
+  }
+
+  /* Theme toggle - better tap target */
+  .theme-toggle {
+    padding: 10px 14px !important;
+  }
+
+  /* Card padding reduction for tight screens */
+  .card-content {
+    padding: 20px !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .page-wrap {
+    padding: 0 16px;
+  }
+
+  .section-grid {
+    gap: 16px;
+  }
+}
+
+@media (max-width: 768px) {
+  .writing-nav {
+    padding: 14px 20px !important;
+  }
+
+  .writing-article {
+    padding: 40px 20px 80px !important;
   }
 }

@@ -28,6 +28,7 @@ export default async function WritingPage({ params }: { params: Promise<{ slug: 
     <div style={{ background: "var(--bg)", minHeight: "100vh" }}>
       {/* Nav strip */}
       <div
+        className="writing-nav"
         style={{
           borderBottom: "1px solid var(--line)",
           padding: "18px 48px",
@@ -69,6 +70,7 @@ export default async function WritingPage({ params }: { params: Promise<{ slug: 
 
       {/* Article */}
       <article
+        className="writing-article"
         style={{
           maxWidth: 680,
           margin: "0 auto",

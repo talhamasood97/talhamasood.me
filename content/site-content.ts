@@ -277,7 +277,7 @@ export const siteContent = {
       { label: "mtmasood25@iitk.ac.in", href: "mailto:mtmasood25@iitk.ac.in" },
       { label: "LinkedIn", href: "https://linkedin.com/in/mohd-talha-masood-84b488138" },
       { label: "GitHub", href: "https://github.com/talhamasood97" },
-      { label: "Resume PDF", href: "/resume.pdf" },
+      { label: "Resume", href: "/resume.pdf" },
     ],
   },
 

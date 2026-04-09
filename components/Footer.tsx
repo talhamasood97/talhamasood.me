@@ -82,7 +82,7 @@ export default function Footer() {
       </div>
 
       <div
-        className="page-wrap"
+        className="page-wrap footer-bottom"
         style={{
           display: "flex",
           justifyContent: "space-between",

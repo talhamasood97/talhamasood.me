@@ -196,10 +196,11 @@ export default function Work() {
       <style>{`
         @media (max-width: 768px) {
           .work-item {
-            grid-template-columns: 1fr !important;
-            gap: 12px !important;
+            grid-template-columns: 60px 1fr !important;
+            gap: 16px 14px !important;
           }
           .work-date {
+            grid-column: 1 / -1 !important;
             text-align: left !important;
           }
         }
