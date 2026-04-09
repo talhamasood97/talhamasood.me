@@ -17,17 +17,17 @@ export const siteContent = {
   // ─── HERO ──────────────────────────────────────────────────
   hero: {
     meta: "Currently @ IIT Kanpur",
-    headlineLine1: "Product-minded",
-    headlineLine2: "operator, turning",
-    headlineLine3: "messy journeys",
+    headlineLine1: "Operator,",
+    headlineLine2: "product thinker —",
+    headlineLine3: "turning journeys",
     headlineLine4: "into",
     headlineEmphasis: "shipped fixes.",
-    sub: "Ex-PhonePe. Two years tracing user journeys across <strong>18+ insurance partners</strong>, finding where revenue quietly leaked, and partnering with product & engineering to plug the holes. Now at IIT Kanpur — and writing about it in public.",
+    sub: "Ex-PhonePe. Two years finding where <strong>18+ insurance partner</strong> journeys leaked revenue — and fixing them with product & engineering. At IIT Kanpur now. Writing about it in public.",
     stats: [
-      { num: "18", suffix: "+", label: "Insurance partners at PhonePe" },
+      { num: "18", suffix: "+", label: "Insurance partners managed" },
       { num: "40", suffix: "+", label: "Channel clients at ICICI Lombard" },
-      { num: "5", suffix: "+", label: "Cross-functional teams coordinated" },
-      { num: "4", suffix: "+", label: "Scalable processes built & shipped" },
+      { num: "5", suffix: "+", label: "Cross-functional teams led" },
+      { num: "4", suffix: "+", label: "End-to-end processes shipped" },
     ],
   },
 
@@ -89,11 +89,11 @@ export const siteContent = {
     {
       logo: "TM",
       logoStyle: { background: "#772432", color: "#fff", fontFamily: "var(--font-jetbrains)" },
-      institution: "Toastmasters International",
-      degree: "Competent Communicator",
-      dates: "CC Credential",
-      note: "Completed the 10-speech Competent Communication manual. Competition-level public speaking in English, Hindi, and Urdu. Every product insight is worthless without the story around it.",
-      tags: ["Public Speaking", "Storytelling", "English · Hindi · Urdu"],
+      institution: "Toastmasters International & Parliamentary Debate",
+      degree: "Public Speaker & Competitive Debater",
+      dates: "Credential",
+      note: "Parliamentary debate competitions and Toastmasters' Competent Communication track. Built the discipline for structured arguments, thinking under pressure, and commanding a room — in English, Hindi, and Urdu. Because the best product insight means nothing if you can't sell it.",
+      tags: ["Parliamentary Debate", "Public Speaking", "English · Hindi · Urdu"],
     },
   ],
 
@@ -221,10 +221,10 @@ export const siteContent = {
   now: {
     month: "April 2026",
     items: [
-      "Joining Mastercard this summer as a Strategy Intern — first seat at a global payments & strategy table. Grateful and prepared.",
-      "Wrapping up Year 1 of MBA at IIT Kanpur — product strategy, analytics, and more case competitions than I expected to enjoy.",
-      "Writing the PhonePe Insurance funnel teardown — the piece closest to my actual edge.",
-      "Shipping StockHealth v2 with expanded technical analysis and sector rotation signals.",
+      "Strategy Intern at Mastercard this summer — first seat at a global payments table.",
+      "Finishing Year 1 at IIT Kanpur — strategy, analytics, case competitions.",
+      "Writing the PhonePe Insurance funnel teardown.",
+      "Shipping StockHealth v2 — tighter briefs, expanded technical signals.",
     ],
   },
 
@@ -273,7 +273,7 @@ export const siteContent = {
     headline: "Let's",
     headlineEmphasis: "build",
     headlineSuffix: "something.",
-    sub: "Heading to Mastercard this summer as a Strategy Intern. Always open to conversations about product, fintech, and anything worth building.",
+    sub: "Strategy Intern at Mastercard this summer. Open to conversations about product, fintech, and anything worth building.",
     links: [
       { label: "mtmasood25@iitk.ac.in", href: "mailto:mtmasood25@iitk.ac.in" },
       { label: "LinkedIn", href: "https://linkedin.com/in/mohd-talha-masood-84b488138" },

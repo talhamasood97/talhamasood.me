@@ -50,7 +50,7 @@ export default function Education() {
               fontWeight: 300,
             }}
           >
-            The foundations behind the work.
+            Where the thinking was built.
           </p>
         </div>
 

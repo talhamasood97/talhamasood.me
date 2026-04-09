@@ -50,7 +50,7 @@ export default function Work() {
               fontWeight: 300,
             }}
           >
-            Two roles. One thread: turning operational chaos into product clarity.
+            Two companies. One discipline: finding where things break and fixing them.
           </p>
         </div>
 

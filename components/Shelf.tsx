@@ -26,7 +26,7 @@ export default function Shelf() {
               marginBottom: 8,
             }}
           >
-            № 08
+            № 07
           </div>
           <h2
             style={{
@@ -49,7 +49,7 @@ export default function Shelf() {
               fontWeight: 300,
             }}
           >
-            Books, shows, and ideas that quietly rewire how I see products, people, and everything in between.
+            Books, shows, poetry. The context behind the work.
           </p>
         </div>
 

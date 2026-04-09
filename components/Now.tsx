@@ -26,7 +26,7 @@ export default function Now() {
               marginBottom: 8,
             }}
           >
-            № 07
+            № 06
           </div>
           <h2
             style={{

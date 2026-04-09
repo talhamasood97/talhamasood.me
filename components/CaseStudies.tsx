@@ -59,7 +59,7 @@ export default function CaseStudies() {
               fontWeight: 300,
             }}
           >
-            Teardowns, strategy memos, build logs. Published in public — even when rough.
+            Teardowns, strategy memos, build logs. Thinking out loud.
           </p>
         </div>
 

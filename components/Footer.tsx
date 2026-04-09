@@ -93,7 +93,7 @@ export default function Footer() {
         }}
       >
         <span>© 2026 Mohd Talha Masood</span>
-        <span>Built in public · Next.js on Vercel</span>
+        <span>talhamasood.me</span>
       </div>
 
       <style>{`
