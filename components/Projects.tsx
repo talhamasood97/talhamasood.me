@@ -51,14 +51,13 @@ export default function Projects() {
         {/* Label column */}
         <div>
           <div style={{ fontFamily: "var(--font-jetbrains)", fontSize: 10, color: "var(--accent)", letterSpacing: "0.12em", textTransform: "uppercase", marginBottom: 8 }}>
-            № 05
+            № 04
           </div>
           <h2 style={{ fontFamily: "var(--font-fraunces)", fontSize: 22, fontWeight: 500, letterSpacing: "-0.02em", lineHeight: 1.2 }}>
-            What I&apos;ve{" "}
-            <em style={{ fontStyle: "italic", color: "var(--accent)" }}>built</em>.
+            Side projects.
           </h2>
           <p style={{ fontSize: 13, color: "var(--text-2)", marginTop: 10, lineHeight: 1.6, fontWeight: 300 }}>
-            Real shipped code. PMs who can build ask sharper questions.
+            All of these started because something annoyed me enough to build the fix.
           </p>
         </div>
 
@@ -79,9 +78,11 @@ export default function Projects() {
             >
               <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", marginBottom: 14, flexWrap: "wrap", gap: 10 }}>
                 <div>
-                  <div style={{ fontFamily: "var(--font-jetbrains)", fontSize: 10, color: "var(--accent)", letterSpacing: "0.12em", textTransform: "uppercase", marginBottom: 6 }}>
-                    ◆ {featured.tag}
-                  </div>
+                  {featured.tag && (
+                    <div style={{ fontFamily: "var(--font-jetbrains)", fontSize: 10, color: "var(--accent)", letterSpacing: "0.12em", textTransform: "uppercase", marginBottom: 6 }}>
+                      ◆ {featured.tag}
+                    </div>
+                  )}
                   <div style={{ fontFamily: "var(--font-fraunces)", fontSize: 28, fontWeight: 600, letterSpacing: "-0.02em", lineHeight: 1 }}>
                     {featured.name}
                     <span style={{ color: "var(--accent)", fontStyle: "italic", fontWeight: 400 }}>
@@ -91,6 +92,17 @@ export default function Projects() {
                 </div>
                 <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
                   <StatusBadge status={featured.status} />
+                  {featured.live && (
+                    <a
+                      href={featured.live}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="hover-link"
+                      style={{ fontFamily: "var(--font-jetbrains)", fontSize: 11, color: "var(--muted)" }}
+                    >
+                      try it ↗
+                    </a>
+                  )}
                   <a
                     href={featured.github}
                     target="_blank"
@@ -98,26 +110,30 @@ export default function Projects() {
                     className="hover-link"
                     style={{ fontFamily: "var(--font-jetbrains)", fontSize: 11, color: "var(--muted)" }}
                   >
-                    github ↗
+                    source ↗
                   </a>
                 </div>
               </div>
 
-              <div style={{ display: "flex", gap: 20, marginBottom: 14 }}>
-                {featured.metrics.map((m) => (
-                  <div key={m} style={{ fontFamily: "var(--font-jetbrains)", fontSize: 11, color: "var(--accent)", letterSpacing: "0.05em" }}>
-                    {m}
-                  </div>
-                ))}
-              </div>
+              {featured.metrics.length > 0 && (
+                <div style={{ display: "flex", gap: 20, marginBottom: 14 }}>
+                  {featured.metrics.map((m) => (
+                    <div key={m} style={{ fontFamily: "var(--font-jetbrains)", fontSize: 11, color: "var(--accent)", letterSpacing: "0.05em" }}>
+                      {m}
+                    </div>
+                  ))}
+                </div>
+              )}
 
-              <p style={{ color: "var(--text-2)", fontSize: 14, lineHeight: 1.65, fontWeight: 300, marginBottom: 12 }}>
+              <p style={{ color: "var(--text-2)", fontSize: 14, lineHeight: 1.65, fontWeight: 300, marginBottom: featured.why ? 12 : 16 }}>
                 {featured.description}
               </p>
 
-              <p style={{ color: "var(--text-2)", fontSize: 13.5, lineHeight: 1.6, fontWeight: 300, fontStyle: "italic", fontFamily: "var(--font-fraunces)", marginBottom: 16, borderLeft: "2px solid var(--line-2)", paddingLeft: 14 }}>
-                {featured.why}
-              </p>
+              {featured.why && (
+                <p style={{ color: "var(--text-2)", fontSize: 13.5, lineHeight: 1.6, fontWeight: 300, fontStyle: "italic", fontFamily: "var(--font-fraunces)", marginBottom: 16, borderLeft: "2px solid var(--line-2)", paddingLeft: 14 }}>
+                  {featured.why}
+                </p>
+              )}
 
               <div style={{ display: "flex", flexWrap: "wrap", gap: 6 }}>
                 {featured.tech.map((t) => <Chip key={t} label={t} />)}
@@ -167,7 +183,7 @@ export default function Projects() {
                     className="hover-link"
                     style={{ fontFamily: "var(--font-jetbrains)", fontSize: 11, color: "var(--muted)", marginTop: 4, display: "inline-block" }}
                   >
-                    github ↗
+                    source ↗
                   </a>
                 </div>
               </FadeIn>

@@ -26,7 +26,7 @@ export default function Shelf() {
               marginBottom: 8,
             }}
           >
-            № 07
+            № 06
           </div>
           <h2
             style={{
@@ -37,20 +37,8 @@ export default function Shelf() {
               lineHeight: 1.2,
             }}
           >
-            What&apos;s shaping{" "}
-            <em style={{ fontStyle: "italic", color: "var(--accent)" }}>how I think</em>.
+            Reading, watching.
           </h2>
-          <p
-            style={{
-              fontSize: 13,
-              color: "var(--text-2)",
-              marginTop: 10,
-              lineHeight: 1.6,
-              fontWeight: 300,
-            }}
-          >
-            Books, shows, poetry. The context behind the work.
-          </p>
         </div>
 
         {/* Content column */}

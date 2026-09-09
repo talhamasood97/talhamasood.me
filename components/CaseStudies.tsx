@@ -36,7 +36,7 @@ export default function CaseStudies() {
               marginBottom: 8,
             }}
           >
-            № 04
+            № 03
           </div>
           <h2
             style={{
@@ -47,8 +47,7 @@ export default function CaseStudies() {
               lineHeight: 1.2,
             }}
           >
-            What I&apos;m{" "}
-            <em style={{ fontStyle: "italic", color: "var(--accent)" }}>writing</em>.
+            Thinking in public.
           </h2>
           <p
             style={{
@@ -59,7 +58,7 @@ export default function CaseStudies() {
               fontWeight: 300,
             }}
           >
-            Teardowns, strategy memos, build logs. Thinking out loud.
+            Build logs, teardowns, and observations. Not polished thought pieces. Just things I noticed while doing the work.
           </p>
         </div>
 
@@ -257,6 +256,8 @@ export default function CaseStudies() {
                     }}
                   >
                     <span>{w.readTime}</span>
+                    <span>·</span>
+                    <span>{w.date}</span>
                   </div>
                 </div>
               </FadeIn>

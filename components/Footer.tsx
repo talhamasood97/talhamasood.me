@@ -5,6 +5,7 @@ export default function Footer() {
 
   return (
     <footer
+      id="hello"
       style={{
         borderTop: "1px solid var(--line)",
         marginTop: 0,
@@ -31,11 +32,7 @@ export default function Footer() {
               lineHeight: 1.05,
             }}
           >
-            {footer.headline}{" "}
-            <em style={{ fontStyle: "italic", color: "var(--accent)" }}>
-              {footer.headlineEmphasis}
-            </em>{" "}
-            {footer.headlineSuffix}
+            {footer.headline}
           </h2>
           <p
             style={{
@@ -92,7 +89,7 @@ export default function Footer() {
           color: "var(--muted)",
         }}
       >
-        <span>© 2026 Mohd Talha Masood</span>
+        <span>{footer.copyright}</span>
         <span>talhamasood.me</span>
       </div>
 

@@ -23,22 +23,22 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Talha",
+  title: "Talha Masood",
   description:
-    "Operator, product thinker. 3+ years solving problems at scale. Ex-PhonePe · IIT Kanpur MBA · Strategy Intern at Mastercard.",
+    "I find where products break, then I fix them. Ex-PhonePe · IIT Kanpur MBA · Mastercard.",
   openGraph: {
-    title: "Mohd Talha Masood",
+    title: "Talha Masood",
     description:
-      "Operator, product thinker. 3+ years solving problems at scale. Ex-PhonePe · IIT Kanpur MBA · Strategy Intern at Mastercard.",
+      "I find where products break, then I fix them. Ex-PhonePe · IIT Kanpur MBA · Mastercard.",
     url: "https://talhamasood.me",
-    siteName: "Mohd Talha Masood",
+    siteName: "Talha Masood",
     locale: "en_IN",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Mohd Talha Masood",
-    description: "Operator, product thinker. Ex-PhonePe · IIT Kanpur MBA · Mastercard.",
+    title: "Talha Masood",
+    description: "I find where products break, then I fix them. Ex-PhonePe · IIT Kanpur MBA · Mastercard.",
   },
   metadataBase: new URL("https://talhamasood.me"),
 };

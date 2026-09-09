@@ -26,7 +26,7 @@ export default function Now() {
               marginBottom: 8,
             }}
           >
-            № 06
+            № 05
           </div>
           <h2
             style={{
@@ -37,8 +37,7 @@ export default function Now() {
               lineHeight: 1.2,
             }}
           >
-            What I&apos;m{" "}
-            <em style={{ fontStyle: "italic", color: "var(--accent)" }}>up to</em>.
+            What I&apos;m doing.
           </h2>
           <div
             style={{

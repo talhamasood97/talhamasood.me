@@ -92,15 +92,11 @@ Open `content/site-content.ts` and find the `shelf` block. Three sub-arrays:
 
 ---
 
-## 5. Update hero stats
+## 5. Update the hero
 
-All four stats are in `siteContent.hero.stats`. Only change these if you have a new real number:
+The headline, body paragraph, and CTAs are in `siteContent.hero`. Edit `headline` and `body` directly; `ctas` is a `{ label, href }` array.
 
-```ts
-{ num: "15", suffix: "+", label: "Insurance partners at PhonePe" },
-```
-
-**Rule: never invent metrics.** Every number must be sourced from real work.
+**Rule: never invent metrics.** Any number mentioned in copy must be sourced from real work.
 
 ---
 

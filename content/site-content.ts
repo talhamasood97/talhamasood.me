@@ -11,30 +11,33 @@ export const siteContent = {
 
   // ─── NAV ───────────────────────────────────────────────────
   nav: {
-    status: "Strategy Intern @ Mastercard · Summer '26",
+    status: "MBA '27, IIT Kanpur",
   },
 
   // ─── HERO ──────────────────────────────────────────────────
   hero: {
-    meta: "Currently @ IIT Kanpur",
-    headlineLine1: "Find the problem.",
-    headlineLine2: "Frame it right.",
-    headlineLine3: "Ship the",
-    headlineEmphasis: "fix.",
-    sub: "3+ years solving problems that impact millions of users.",
-    stats: [
-      { num: "18", suffix: "+", label: "Insurance partners managed" },
-      { num: "40", suffix: "+", label: "Channel clients at ICICI Lombard" },
-      { num: "5", suffix: "+", label: "Cross-functional teams led" },
-      { num: "4", suffix: "+", label: "End-to-end processes shipped" },
+    headline: "I find where products break, then I fix them.",
+    body: "Before business school, I spent two years at PhonePe working on insurance operations. I wasn't a PM, but I sat close enough to the product to see how things actually broke: funnels that leaked revenue, catalogues full of bad data, support queues that told you more than any dashboard could. Last summer I interned at Mastercard, where I built an AI tool that turned a 2.5-hour analyst workflow into a 15-minute one. Now I'm finishing my MBA at IIT Kanpur and looking for a product role.",
+    ctas: [
+      { label: "Read my writing →", href: "#writing" },
+      { label: "Resume ↓", href: "/resume.pdf" },
     ],
   },
 
   // ─── WORK ─────────────────────────────────────────────────
-  // PhonePe + ICICI Lombard only.
-  // IIT Kanpur and VIT live in the Education section below.
-  // Mastercard (upcoming) lives in the Now section.
   work: [
+    {
+      logo: "M",
+      logoSrc: "/logos/mastercard.jpg",
+      logoStyle: { background: "#ff5f00", color: "#fff" },
+      role: "Intern, Finance Strategy",
+      company: "Mastercard",
+      location: "Gurugram",
+      dates: "SUMMER '26",
+      bullets: [
+        "I built SHARP, an LLM-based tool on Microsoft Copilot that automates benchmark retrieval for the Value Quantification team. The old process took an analyst about 2.5 hours per request. SHARP does it in 15 to 20 minutes. I also designed a confidence-scoring rubric so stakeholders could see how much to trust each output, because fast answers aren't useful if nobody knows when they're wrong.",
+      ],
+    },
     {
       logo: "P",
       logoSrc: "/logos/phonepe.jpg",
@@ -44,8 +47,7 @@ export const siteContent = {
       location: "Bengaluru",
       dates: "AUG '23 — JUL '25",
       bullets: [
-        "Traced revenue leakages across 18+ insurance partners — mapped drop-offs end-to-end and fixed them with Product & Engineering. The work that lives at the seam of ops and product.",
-        "Built real-time CX visibility systems that cut drop-offs by 20% in the highest-churn journeys. Made the invisible visible: not just that users left, but exactly where.",
+        "This is where I learned to think in user journeys. I worked across 15+ insurer partnerships, tracing where people dropped off during insurance purchases and where revenue quietly leaked out. I worked with five analysts and the engineering team to build a real-time journey tracker, and we managed to cut drop-offs by 20% on the worst funnels. I also overhauled the motor insurance catalogue, getting 2W/4W data errors down from 10%/7% to under 2%. Most of what I know about how products actually work in practice comes from this job.",
       ],
     },
     {
@@ -57,76 +59,32 @@ export const siteContent = {
       location: "Bengaluru",
       dates: "JUL '20 — NOV '21",
       bullets: [
-        "Primary contact for 40+ channel partners, the product team, and leadership — strategy, operations, and every escalation in between. Retention went from 8% to 35% in a year.",
-        "Beta-tested features, structured user feedback, defined acceptance criteria with the product team. Where I learned ops instinct and product thinking are the same skill, differently named.",
+        "My first job out of college. I ran consulting engagements for 40+ auto dealership partners, mostly translating CRM and MIS data into something the leadership team could act on. One account had 8% year-on-year retention, which everyone had accepted as normal. I spent a year figuring out why and brought it up to 35%. I also worked with the product team on new SaaS feature launches, writing user stories and managing timelines through Jira. That was when I first noticed the gap between a feature being shipped and a feature being used.",
       ],
     },
   ],
 
-  // ─── EDUCATION ─────────────────────────────────────────────
-  education: [
-    {
-      logo: "IK",
-      logoSrc: "/logos/iit-kanpur.jpg",
-      logoStyle: { background: "#0b3d2e", color: "#a8d5ba", fontFamily: "var(--font-fraunces)" },
-      institution: "Indian Institute of Technology, Kanpur",
-      degree: "MBA",
-      dates: "2025 — 2027",
-      note: "Sharpening product, strategy, and analytics instincts at India's top institute. Exploring product management, fintech, and consumer internet — and writing case studies in public.",
-      tags: ["Product Management", "Strategy", "Fintech"],
-    },
-    {
-      logo: "VIT",
-      logoSrc: "/logos/vit.jpg",
-      logoStyle: { background: "#162040", color: "#e8c97a", fontFamily: "var(--font-jetbrains)" },
-      institution: "VIT Vellore",
-      degree: "B.Tech, Electrical & Electronics Engineering",
-      dates: "2016 — 2020",
-      note: "Where the systems thinking and problem-solving foundation was built. The engineering instinct that makes product work more rigorous — and the habit of tracing problems to root causes, not symptoms.",
-      tags: ["Electrical Engineering", "Systems Thinking"],
-    },
-    {
-      logo: "TM",
-      logoStyle: { background: "#772432", color: "#fff", fontFamily: "var(--font-jetbrains)" },
-      institution: "Toastmasters International & Parliamentary Debate",
-      degree: "Public Speaker & Competitive Debater",
-      dates: "Credential",
-      note: "Parliamentary debate competitions and Toastmasters' Competent Communication track. Built the discipline for structured arguments, thinking under pressure, and commanding a room — in English, Hindi, and Urdu. Because the best product insight means nothing if you can't sell it.",
-      tags: ["Parliamentary Debate", "Public Speaking", "English · Hindi · Urdu"],
-    },
-  ],
-
-  // ─── OPERATING PRINCIPLES ──────────────────────────────────
-  principles: [
+  // ─── BELIEFS ────────────────────────────────────────────────
+  beliefs: [
     {
       num: "/01",
-      title: "Find the leak before pitching the feature.",
-      body: "Most \"growth ideas\" are distractions from a broken funnel. I always trace the journey first — drop-off points are usually screaming louder than any roadmap doc.",
+      title: "The support queue knows more than the strategy deck.",
+      body: "At PhonePe I spent months running SQL queries to understand why users dropped off. Then one day I sat with the CX team and listened to actual support calls. I learned more in that afternoon than I had in weeks of data analysis. The data tells you what happened. The person on the phone tells you why.",
     },
     {
       num: "/02",
-      title: "Ship the smallest fix that proves the thesis.",
-      body: "If a hypothesis can be tested with a script, a Sheet, and a Slack message — do that before scoping a sprint. Speed of learning > size of solution.",
+      title: "Most growth ideas are broken funnels in disguise.",
+      body: "The motor catalogue at PhonePe had a 10% error rate on 2W listings. Nobody was asking for a new feature to fix it. But once we cleaned the data, conversion improved without changing a single screen. Sometimes the highest-impact work is the least interesting to talk about in a meeting.",
     },
     {
       num: "/03",
-      title: "Dashboards are products too.",
-      body: "If nobody opens your dashboard daily, it doesn't exist. Treat internal tooling with the same UX rigour as customer-facing surfaces.",
+      title: "An AI output without a confidence signal is just a guess.",
+      body: "When I built SHARP at Mastercard, the speed was the obvious win: 2.5 hours down to 15 minutes. But the thing stakeholders actually cared about was the scoring rubric. They wanted to know which answers to trust and which ones to verify. I think about that a lot when I see AI products that present every output with equal confidence.",
     },
     {
       num: "/04",
-      title: "Operators see what analysts miss.",
-      body: "The best product insights come from sitting in the support queue, not the strategy deck. I owe my best ideas to angry users and tired ops teammates.",
-    },
-    {
-      num: "/05",
-      title: "Quantify the obvious. Question the certain.",
-      body: "\"Everyone knows X\" is where most product debt hides. I write numbers next to the obvious and ask why next to the certain.",
-    },
-    {
-      num: "/06",
-      title: "Build in public, even when it's ugly.",
-      body: "The best feedback I've ever gotten came from shipping rough things early. Polish is a tax you pay later, not a prerequisite.",
+      title: "If you're the user, you can't fake the problem.",
+      body: "I built StockHealth because I was frustrated with my own stock alerts. I built VibePath because planning a weekend trip from Kanpur was genuinely annoying. Working on something where you feel the problem yourself is different from working on something where you have to imagine the problem. The questions you ask are sharper.",
     },
   ],
 
@@ -136,23 +94,18 @@ export const siteContent = {
   upcomingWritings: [
     {
       tag: "Teardown",
-      title: "Why PhonePe Insurance's funnel leaks where it does",
-      description: "A walkthrough of the three highest-impact drop-off points in insurance purchase flows — and the fixes I'd ship first if I were PM.",
-      readTime: "8 min read",
+      title: "Where PhonePe Insurance loses people",
+      description: "I spent two years watching the insurance purchase funnel from the inside. Here are the three drop-off points that hurt the most, and what I would change first.",
+      readTime: "8 min",
+      date: "Nov '26",
       status: "In progress",
     },
     {
-      tag: "Strategy memo",
-      title: "If I were PM at Zepto: the next 90 days",
-      description: "A zero-to-one PM plan for the dark-store category. Inputs, hypotheses, and the metrics that would actually matter on day 91.",
-      readTime: "12 min read",
-      status: "Drafting",
-    },
-    {
-      tag: "Deep dive",
-      title: "How operations work becomes product instinct",
-      description: "The frames I carry from 4 years in ops that no PM bootcamp taught me — and how I'd have been a worse PM without them.",
-      readTime: "~7 min read",
+      tag: "Reflection",
+      title: "Ops people make underrated PMs",
+      description: "Two years in insurance operations, then a summer building AI tools. Some thoughts on why people who've worked close to the mess tend to build differently.",
+      readTime: "7 min",
+      date: "Jan '27",
       status: "Drafting",
     },
   ],
@@ -160,70 +113,48 @@ export const siteContent = {
   // ─── PROJECTS ──────────────────────────────────────────────
   projects: {
     featured: {
-      name: "Stock",
-      nameEmphasis: "Health",
-      tag: "The hero project",
+      name: "vibe",
+      nameEmphasis: "path",
+      tag: "",
       status: "live" as const,
-      description: "An institutional-grade NSE portfolio intelligence bot that delivers 3 scheduled Telegram briefs per trading day. Synthesises 7 contextual layers — fundamentals, sector benchmarks, stateful memory, news, earnings, technicals, and portfolio impact — into decision-ready briefs sorted by ₹ impact, not % move. Stateful conviction scoring (1–10) per holding.",
-      why: "Every existing stock tracking app optimised for noise. I wanted signal. The PM lesson: trust is the actual feature — especially in financial products.",
-      metrics: ["7 context layers", "3 briefs / day", "₹0 monthly cost"],
-      tech: ["Python", "SQLite", "Gemini API", "Groq API", "Telegram Bot", "pandas-ta", "yfinance"],
-      github: "https://github.com/talhamasood97/StockHealth",
+      description: "Planning a weekend trip from a Tier 2 city in India means juggling Google Maps, MakeMyTrip, blog posts, and WhatsApp groups at the same time. VibePath takes your budget, where you're starting from, and what kind of trip you want, and gives you three fully costed itineraries across 62 destinations. Budget is a slider, not a filter. A second LLM fact-checks the first one's suggestions before you see them.",
+      why: "",
+      metrics: [] as string[],
+      tech: ["TypeScript"],
+      github: "https://github.com/talhamasood97/vibepath",
+      live: "https://vibepath.pages.dev",
     },
     others: [
+      {
+        name: "Stock",
+        nameEmphasis: "Health",
+        status: "live" as const,
+        description: "I got tired of stock alerts that told me a stock moved 3% without telling me whether that mattered for my actual portfolio. StockHealth sends me Telegram briefs three times a day, sorted by rupee impact instead of percentage. It has a conviction score per holding (1 to 10) that only updates when there's evidence across seven data layers: fundamentals, sector benchmarks, news, earnings, technicals, memory, and portfolio impact. Runs entirely on free-tier APIs.",
+        tech: ["Python"],
+        github: "https://github.com/talhamasood97/StockHealth",
+      },
       {
         name: "Dua",
         nameEmphasis: "Vault",
         status: "live" as const,
-        description: "A clean, searchable archive of authentic Islamic duas with verified sources. Built because every existing app buried sourcing behind ads and dark patterns.",
-        why: "Trust as the actual feature — especially in religious content. Stripped everything down to the dua and its source.",
-        tech: ["TypeScript", "React", "Next.js"],
+        description: "Every dua app I tried either had no source verification or buried it behind ads. DuaVault is a simple archive where every dua links to its authentic source. I built it mostly for myself, but it clarified something I keep thinking about: in religious content, people won't use your product if they can't verify what it's telling them.",
+        tech: ["TypeScript"],
         github: "https://github.com/talhamasood97/DuaVault",
       },
-      {
-        name: "vibe",
-        nameEmphasis: "path",
-        status: "wip" as const,
-        description: "An experiment in mood-driven discovery. Exploring how taste and emotion can replace search bars as the primary interface for finding things you'll love.",
-        why: "Search assumes you know what you want. Vibes assume you know how you feel. These are different entry points into the same need.",
-        tech: ["TypeScript", "React"],
-        github: "https://github.com/talhamasood97/vibepath",
-      },
     ],
-  },
-
-  // ─── TOOLKIT ───────────────────────────────────────────────
-  toolkit: {
-    product: [
-      "Product Strategy", "Roadmapping", "User Research", "Journey Mapping",
-      "PRD Writing", "A/B Testing", "Stakeholder Management", "OKRs",
-      "Revenue Leakage Analysis", "CRM (Salesforce · Zoho)",
-    ],
-    data: [
-      "SQL", "Python (scripting)", "pandas", "Google Sheets",
-      "Excel", "Looker / Metabase", "Data Analysis", "Dashboard Design",
-    ],
-    build: [
-      "HTML · CSS", "TypeScript", "React", "Next.js",
-      "Git", "Telegram Bot API", "Gemini API", "Groq API", "SQLite",
-    ],
-    communication: {
-      credential: "Toastmasters — Competent Communicator",
-      detail: "Completed the 10-speech Competent Communication manual through Toastmasters International. Competition-level public speaking in English, Hindi, and Urdu.",
-      languages: ["English", "Hindi", "Urdu"],
-      note: "PMs who can tell stories ship better products.",
-    },
   },
 
   // ─── NOW ───────────────────────────────────────────────────
   // Update this monthly. Just edit the items array.
   now: {
-    month: "April 2026",
+    month: "Sep 2026",
     items: [
-      "Strategy Intern at Mastercard this summer — first seat at a global payments table.",
-      "Finishing Year 1 at IIT Kanpur — strategy, analytics, case competitions.",
-      "Writing the PhonePe Insurance funnel teardown.",
-      "Shipping StockHealth v2 — tighter briefs, expanded technical signals.",
+      "Second year at IIT Kanpur, after a summer at Mastercard.",
+      "Currently at e-Stone Technology as a Founder's Office intern, working on AI-led business efficiency and automation for their IT solutions practice (Navi Mumbai and New York).",
+      "Still maintaining VibePath and learning from how people actually use it.",
+      "Re-reading Marty Cagan's Inspired.",
+      "Following what's left of the F1 season.",
+      "Reading Urdu poetry when I can.",
     ],
   },
 
@@ -233,52 +164,36 @@ export const siteContent = {
       {
         title: "Inspired",
         author: "Marty Cagan",
-        note: "The book that made my ops work click as product work. Non-negotiable for anyone pivoting to PM. Second read hits differently.",
-      },
-      {
-        title: "Continuous Discovery Habits",
-        author: "Teresa Torres",
-        note: "Changed how I think about research cadence. Discovery isn't a phase — it's a habit. The weekly customer interview rhythm is now locked in.",
-      },
-      {
-        title: "Escape Velocity",
-        author: "Geoffrey Moore",
-        note: "Strategy for navigating product maturity cycles. Required reading for anyone working in fintech or insurance.",
+        note: "Read it once before PhonePe and thought it was good advice. Read it again after, and realized half the things I'd figured out at work already had names in this book.",
       },
     ],
     watching: [
       {
         title: "Drive to Survive",
-        sub: "Netflix · Formula 1",
-        note: "A masterclass in turning a legacy sport into a product story. Every season is a case study in audience expansion and how narrative beats performance for mainstream adoption.",
-      },
-      {
-        title: "Severance",
-        sub: "Apple TV+",
-        note: "The best show about work-life separation ever made. Also deeply unsettling in the best way. Lumon Industries has the worst product culture I've ever seen.",
+        sub: "Netflix, Formula 1",
+        note: "Formula 1 was a niche European sport for decades, and then Netflix turned it into a global thing without losing the existing audience. That's a hard thing to pull off.",
       },
     ],
     reading: [
       {
-        title: "Selected Ghazals",
+        title: "Ghalib's Ghazals",
         author: "Mirza Ghalib",
-        note: "Every good PM needs a language for the things numbers can't say. Urdu poetry is my counterweight to dashboards. Ghalib wrote about longing in a way that somehow explains user retention.",
+        note: "I read Ghalib because I like Urdu poetry, not because it makes me a better PM. Though it does remind me that most things worth saying resist being said clearly on the first try.",
       },
     ],
   },
 
   // ─── FOOTER ────────────────────────────────────────────────
   footer: {
-    headline: "Let's",
-    headlineEmphasis: "build",
-    headlineSuffix: "something.",
-    sub: "Strategy Intern at Mastercard this summer. Open to conversations about product, fintech, and anything worth building.",
+    headline: "Get in touch.",
+    sub: "Looking for roles in product, growth, or strategy starting 2027. Happy to talk about anything on this site, or anything not on it. Email works best.",
     links: [
-      { label: "mtmasood25@iitk.ac.in", href: "mailto:mtmasood25@iitk.ac.in" },
-      { label: "LinkedIn", href: "https://linkedin.com/in/mohd-talha-masood-84b488138" },
+      { label: "talhamasood95@gmail.com", href: "mailto:talhamasood95@gmail.com" },
+      { label: "LinkedIn", href: "https://linkedin.com/in/mtmasood25" },
       { label: "GitHub", href: "https://github.com/talhamasood97" },
       { label: "Resume", href: "/resume.pdf" },
     ],
+    copyright: "© 2026 Talha Masood",
   },
 
 } as const;

@@ -19,19 +19,19 @@
 }
 
 [data-theme="light"] {
-  --bg: #faf9f7;
-  --bg-2: #f3f2ef;
-  --bg-3: #eeede9;
-  --line: #e5e3de;
-  --line-2: #d8d6d0;
-  --text: #1a1a18;
-  --text-2: #5a5c58;
-  --muted: #9a9c98;
-  --accent: #2d6b48;
-  --accent-2: #245a3c;
-  --accent-soft: rgba(45, 107, 72, 0.08);
-  --card: #f3f2ef;
-  --card-h: #eceae6;
+  --bg: #f5f5f0;
+  --bg-2: #eaeae4;
+  --bg-3: #ddddd5;
+  --line: #ccccc4;
+  --line-2: #bbbbb2;
+  --text: #1a1a1a;
+  --text-2: #3d3d3a;
+  --muted: #6a6a64;
+  --accent: #2d7a50;
+  --accent-2: #245f3f;
+  --accent-soft: rgba(45, 122, 80, 0.1);
+  --card: #eaeae4;
+  --card-h: #e1e1d9;
 }
 
 @theme inline {
@@ -138,8 +138,8 @@ a {
   position: absolute;
   top: calc(100% + 12px);
   right: 0;
-  background: #fffbe6;
-  border: 1.5px solid #d4aa00;
+  background: #fdfaf0;
+  border: 1.5px solid #d4a843;
   border-radius: 12px;
   padding: 12px 14px;
   width: 210px;
@@ -147,7 +147,7 @@ a {
   font-size: 12px;
   line-height: 1.55;
   color: #4a3800;
-  box-shadow: 3px 3px 0 #d4aa00;
+  box-shadow: 3px 3px 0 #d4a843;
   transform: rotate(1.8deg);
   z-index: 300;
   pointer-events: none;
@@ -160,7 +160,7 @@ a {
   right: 22px;
   border-left: 7px solid transparent;
   border-right: 7px solid transparent;
-  border-bottom: 8px solid #d4aa00;
+  border-bottom: 8px solid #d4a843;
 }
 
 [data-theme="light"] .sticker {

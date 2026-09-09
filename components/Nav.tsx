@@ -2,8 +2,9 @@
 
 import { useEffect, useState, useRef } from "react";
 import { useTheme } from "./ThemeProvider";
+import { siteContent } from "@/content/site-content";
 
-const NAV_SECTIONS = ["work", "education", "principles", "writing", "projects", "toolkit", "now", "shelf"];
+const NAV_SECTIONS = ["work", "beliefs", "writing", "projects", "now", "shelf", "hello"];
 
 export default function Nav() {
   const { theme, toggle } = useTheme();
@@ -49,9 +50,10 @@ export default function Nav() {
 
   const navLinks = [
     { id: "work", label: "Work" },
-    { id: "projects", label: "Projects" },
     { id: "writing", label: "Writing" },
+    { id: "projects", label: "Projects" },
     { id: "shelf", label: "Shelf" },
+    { id: "hello", label: "Say hello" },
   ];
 
   return (
@@ -90,7 +92,7 @@ export default function Nav() {
             padding: 0,
           }}
         >
-          Mohd Talha <em style={{ fontStyle: "italic", color: "var(--accent)" }}>Masood</em>
+          Talha <em style={{ fontStyle: "italic", color: "var(--accent)" }}>Masood</em>
         </button>
 
         {/* Nav links — hidden on mobile */}
@@ -141,7 +143,7 @@ export default function Nav() {
                 display: "inline-block",
               }}
             />
-            Strategy Intern @ Mastercard · Summer &apos;26
+            {siteContent.nav.status}
           </div>
 
           {/* Theme toggle */}

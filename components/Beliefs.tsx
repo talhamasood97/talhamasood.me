@@ -1,12 +1,12 @@
 import { siteContent } from "@/content/site-content";
 import FadeIn from "./FadeIn";
 
-export default function Principles() {
-  const { principles } = siteContent;
+export default function Beliefs() {
+  const { beliefs } = siteContent;
 
   return (
     <section
-      id="principles"
+      id="beliefs"
       style={{
         paddingTop: 90,
         paddingBottom: 90,
@@ -26,7 +26,7 @@ export default function Principles() {
               marginBottom: 8,
             }}
           >
-            № 03
+            № 02
           </div>
           <h2
             style={{
@@ -37,20 +37,8 @@ export default function Principles() {
               lineHeight: 1.2,
             }}
           >
-            How I{" "}
-            <em style={{ fontStyle: "italic", color: "var(--accent)" }}>think</em>.
+            A few things I keep coming back to.
           </h2>
-          <p
-            style={{
-              fontSize: 13,
-              color: "var(--text-2)",
-              marginTop: 10,
-              lineHeight: 1.6,
-              fontWeight: 300,
-            }}
-          >
-            The operating principles I actually use — not aspirational, just observed.
-          </p>
         </div>
 
         {/* Content column */}
@@ -62,7 +50,7 @@ export default function Principles() {
           }}
           className="principles-grid"
         >
-          {principles.map((p, i) => (
+          {beliefs.map((p, i) => (
             <FadeIn key={p.num} delay={i * 0.07}>
               <div
                 className="hover-card"

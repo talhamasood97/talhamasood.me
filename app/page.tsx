@@ -1,8 +1,7 @@
 import Nav from "@/components/Nav";
 import Hero from "@/components/Hero";
 import Work from "@/components/Work";
-import Education from "@/components/Education";
-import Principles from "@/components/Principles";
+import Beliefs from "@/components/Beliefs";
 import CaseStudies from "@/components/CaseStudies";
 import Projects from "@/components/Projects";
 import Now from "@/components/Now";
@@ -21,10 +20,7 @@ export default function Home() {
           <Work />
         </div>
         <div className="page-wrap">
-          <Education />
-        </div>
-        <div className="page-wrap">
-          <Principles />
+          <Beliefs />
         </div>
         <div className="page-wrap">
           <CaseStudies />

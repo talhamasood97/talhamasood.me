@@ -154,14 +154,14 @@ export default async function WritingPage({ params }: { params: Promise<{ slug: 
             ← Back home
           </Link>
           <a
-            href="mailto:mtmasood25@iitk.ac.in"
+            href="mailto:talhamasood95@gmail.com"
             style={{
               fontFamily: "var(--font-jetbrains)",
               fontSize: 12,
               color: "var(--accent)",
             }}
           >
-            mtmasood25@iitk.ac.in ↗
+            talhamasood95@gmail.com ↗
           </a>
         </div>
       </article>

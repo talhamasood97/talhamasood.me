@@ -38,20 +38,8 @@ export default function Work() {
               lineHeight: 1.2,
             }}
           >
-            Where I&apos;ve{" "}
-            <em style={{ fontStyle: "italic", color: "var(--accent)" }}>shipped</em>.
+            Where I&apos;ve worked.
           </h2>
-          <p
-            style={{
-              fontSize: 13,
-              color: "var(--text-2)",
-              marginTop: 10,
-              lineHeight: 1.6,
-              fontWeight: 300,
-            }}
-          >
-            Two companies. One discipline: finding where things break and fixing them.
-          </p>
         </div>
 
         {/* Content column */}
